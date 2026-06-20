@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Monarch Music System",
+  "description": "An offline RPG-themed music player inspired by Solo Leveling's Shadow Monarch Hunter System with synthesized summoning and fully styled HUD dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
